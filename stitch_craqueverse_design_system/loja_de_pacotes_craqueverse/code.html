@@ -1,0 +1,266 @@
+<!DOCTYPE html><html class="dark" lang="pt-BR" style=""><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KickMint - Mercado de Pacotes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;0,800;0,900;1,700;1,800;1,900&amp;family=Inter:wght@400;500;700&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#6ffbbe",
+                        "primary-container": "#10b981",
+                        "on-secondary": "#283044",
+                        "on-tertiary-container": "#711419",
+                        "on-secondary-container": "#adb4ce",
+                        "on-primary-container": "#00422b",
+                        "on-error": "#690005",
+                        "holo-gold": "#F59E0B",
+                        "on-background": "#dde4dd",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-container-low": "#161d19",
+                        "surface-container-high": "#242c27",
+                        "text-muted": "#94A3B8",
+                        "surface-tint": "#4edea3",
+                        "neon-purple": "#8B5CF6",
+                        "on-tertiary": "#650911",
+                        "text-primary": "#F8FAFC",
+                        "secondary-fixed": "#dae2fd",
+                        "error-container": "#93000a",
+                        "surface-dim": "#0e1511",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "score-up": "#22C55E",
+                        "secondary": "#bec6e0",
+                        "outline-variant": "#3c4a42",
+                        "on-primary": "#003824",
+                        "surface-variant": "#2f3632",
+                        "on-surface-variant": "#bbcabf",
+                        "outline": "#86948a",
+                        "on-tertiary-fixed": "#410005",
+                        "on-tertiary-fixed-variant": "#842225",
+                        "primary-fixed-dim": "#4edea3",
+                        "surface-container-highest": "#2f3632",
+                        "tertiary-container": "#fc7c78",
+                        "score-down": "#EF4444",
+                        "secondary-container": "#3f465c",
+                        "background": "#0e1511",
+                        "surface-bright": "#343b36",
+                        "primary": "#4edea3",
+                        "on-surface": "#dde4dd",
+                        "on-secondary-fixed": "#131b2e",
+                        "surface": "#0e1511",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "surface-container": "#1a211d",
+                        "on-primary-fixed-variant": "#005236",
+                        "inverse-primary": "#006c49",
+                        "inverse-surface": "#dde4dd",
+                        "surface-container-lowest": "#09100c",
+                        "inverse-on-surface": "#2b322d",
+                        "tertiary": "#ffb3af",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#002113",
+                        "secondary-fixed-dim": "#bec6e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "p-card": "16px",
+                        "gap-grid": "16px",
+                        "margin-desktop": "32px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-md": ["Montserrat"],
+                        "data-lg": ["JetBrains Mono"],
+                        "body-sm": ["Inter"],
+                        "data-md": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "display-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "data-lg": ["20px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "data-md": ["16px", {"lineHeight": "20px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(148, 163, 184, 0.1);
+        }
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(78, 222, 163, 0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite linear;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-24">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant shadow-sm flex justify-between items-center px-margin-mobile h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden border border-primary/30 cursor-pointer active:scale-95 transition-transform">
+<img alt="user_profile_avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbHKsEGZM8ak-n1bbhxgavUrLHQXxxbSC8prSBVE4r1ohPpWbLjWvAjZY8MWmMBlTaC77u_wi0wifu_97i2Rg3x0Gh3pjLV6radYrL3auDXyH-gtIsOrvs1q1P4EHUzaeY6XIE3sVoZGtSrcpHKgGPLEzKmR8aDLhb_Gl-OyAXck_cThPDE3AiMam9z-YMIz_hnh7HViE-B7nKHIzNVnzE0rqvkOoLWgfOisDDZDeOug-1-by8THXK_Va0-fwlPXM4fvECL_MmUcY">
+</div>
+<h1 class="font-display-md text-headline-sm font-black text-primary italic tracking-tighter">KickMint</h1>
+</div>
+<div class="flex items-center gap-2 bg-surface-container rounded-full px-3 py-1 border border-outline-variant cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined text-holo-gold text-[20px]">payments</span>
+<span class="font-data-md text-data-md text-primary">0.42 ETH</span>
+</div>
+</header>
+<main class="pt-20 px-margin-mobile max-w-2xl mx-auto space-y-8">
+<!-- Header Section -->
+<section class="space-y-2">
+<h2 class="font-display-md text-display-md text-text-primary">Loja de Pacotes</h2>
+<p class="text-on-surface-variant font-body-md">Reforce seu elenco com figurinhas exclusivas baseadas em performance real.</p>
+</section>
+<!-- Featured Pack: Elite -->
+<section class="relative group">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary to-holo-gold rounded-2xl blur opacity-20 group-hover:opacity-40 transition duration-1000"></div>
+<div class="relative glass-panel rounded-2xl overflow-hidden shadow-2xl border border-primary/20">
+<div class="aspect-[4/5] relative overflow-hidden">
+<img alt="Pacote Elite" class="w-full h-full object-cover transform transition-transform duration-700 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB4cnQy6zIVU6Yy3vYiJNISObcBpqTC_theMQytMf_uMDZYF0S-MqvqHszFo6zqmoYuWVX8byhp4MZkVhWCMHsxs0rlEKpnl3hygfGCXSq_mLWsf6CI9syKrMALspLKYdh3Xcpvrm6MwT-DXFU8xaaw0WL_9GAVnVMV9OsnW0tsgrH9jdWqyzwAkSO8qXvyp1K1lm7p9-rFm1QxxwHplzOV3UWImfrL4tZZLHtDEAG4MJIJnQafPY5rmAJeEVo4PViGeOoRinVyikI">
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<!-- Rarity Badge -->
+<div class="absolute top-4 right-4 bg-holo-gold text-on-tertiary-fixed font-label-caps px-3 py-1 rounded-full shadow-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">star</span>
+                        ELITE NFT
+                    </div>
+</div>
+<div class="p-6 space-y-4">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="font-display-md text-headline-sm text-primary uppercase tracking-tight">Pacote Elite</h3>
+<p class="text-on-surface-variant font-body-sm">5 Figurinhas • 1 Garantida Rara+</p>
+</div>
+<div class="text-right">
+<span class="block text-holo-gold font-data-lg text-data-lg">0.05 ETH</span>
+<span class="text-on-surface-variant font-body-sm">≈ $124.50</span>
+</div>
+</div>
+<button class="w-full py-4 bg-gradient-to-r from-primary-container to-[#065f46] text-on-primary-container font-display-md text-headline-sm rounded-xl shadow-[0_0_20px_rgba(16,185,129,0.3)] hover:shadow-[0_0_30px_rgba(16,185,129,0.5)] active:scale-[0.98] transition-all flex items-center justify-center gap-3">
+<span class="material-symbols-outlined">shopping_cart</span>
+                        Comprar e Abrir
+                    </button>
+</div>
+</div>
+</section>
+<!-- Other Packs List -->
+<section class="space-y-4">
+<div class="flex items-center justify-between">
+<h4 class="font-headline-sm text-on-surface font-bold">Mais Opções</h4>
+<span class="font-label-caps text-primary cursor-pointer hover:underline transition-all">Ver todos</span>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<!-- Rarity: Raro -->
+<div class="glass-panel p-4 rounded-xl flex items-center gap-4 border-l-4 border-neon-purple cursor-pointer hover:bg-surface-variant/50 transition-colors group">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A premium collectible trading card pack for a digital soccer game, featuring a dark purple metallic finish with glowing violet neon highlights. The pack is shown at a slight angle with sharp, high-tech geometric patterns and a central silver hexagonal logo. The lighting is cinematic, with purple rim light reflecting off the metallic surfaces against a deep charcoal background, creating a sense of rarity and digital prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkFRQT_D8s0eSpjPXYwMnaVfFz4ebXY5IMkI5D4Bum_TtgTtglGwNk-m_T6twYn1H3YQZ2QESi9gD_n4A3I-Fbs2vktO8hPxXk7Ou05feBkE_AU5D-JtxhOAcHOpWp9ugxWb4-yZ_fpn9G0iA9atawqP0e0mMOtW7XSCerxvhWRWi_ItgsxR0gwcgPs-WEt3fbCiv1OiHEvQQf4sd0HBdYLa5ptaeb1O8g0skYcDRprdJ_dcYrZ26Vj8YjrIr7sJ7XCANHGmVC_EM">
+</div>
+<div class="flex-grow">
+<h5 class="font-display-md text-body-lg text-text-primary">Pacote Raro</h5>
+<p class="text-on-surface-variant font-body-sm">3 Figurinhas • Sorte Épica</p>
+</div>
+<div class="text-right">
+<span class="font-data-md text-neon-purple">0.02 ETH</span>
+<button class="mt-1 block text-primary font-label-caps bg-primary/10 px-2 py-1 rounded text-[10px]">DETALHES</button>
+</div>
+</div>
+<!-- Rarity: Comum -->
+<div class="glass-panel p-4 rounded-xl flex items-center gap-4 border-l-4 border-outline cursor-pointer hover:bg-surface-variant/50 transition-colors group">
+<div class="w-20 h-20 rounded-lg overflow-hidden bg-surface-container-highest flex-shrink-0">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform" data-alt="A standard digital collectible pack with a matte industrial grey and teal finish. The design features clean lines and a simple embossed soccer ball icon in the center. The lighting is balanced and professional, suggesting an accessible yet high-quality entry-level product. The pack sits in a clean digital environment with subtle teal bokeh lights in the background, maintaining the modern sports aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH3V6LHNB1x9i3iSgU31ulzAh3kQ_1f_WVVYJLu9OMw0JSzKwPA_niD3LKOBrBleH84FcKVA-ABg1tB6WYpQtCbBm8PXt7ZGT7DUwgqq2SgWzETUk2QMFoSHwNSmZu0V3mAkP2LJ4IMkWfCnbexhyQ_yACma0fXni5VfabuYpEAj1dZt7fdRWneZHpkIngB_brc0an-7zxOe3JvPQJrqjs4N94-ygLT-dCgVDFbYMsqeTRoL7xpzMzMHjM9cxfnl7WnXavU8mn6mw">
+</div>
+<div class="flex-grow">
+<h5 class="font-display-md text-body-lg text-text-primary">Pacote Comum</h5>
+<p class="text-on-surface-variant font-body-sm">3 Figurinhas • Base Set</p>
+</div>
+<div class="text-right">
+<span class="font-data-md text-outline">0.005 ETH</span>
+<button class="mt-1 block text-primary font-label-caps bg-primary/10 px-2 py-1 rounded text-[10px]">DETALHES</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Promotion Banner -->
+<section class="glass-panel p-6 rounded-2xl bg-gradient-to-br from-surface-container-high to-surface-dim overflow-hidden relative">
+<div class="shimmer absolute inset-0 pointer-events-none opacity-30"></div>
+<div class="relative z-10 flex flex-col md:flex-row items-center gap-6">
+<div class="text-center md:text-left space-y-2">
+<h4 class="font-display-md text-headline-sm text-primary">Início de Temporada!</h4>
+<p class="text-on-surface-variant font-body-md">Ganhe um Pacote Comum grátis ao completar seu primeiro desafio de troca.</p>
+<button class="mt-4 px-6 py-2 border border-primary text-primary rounded-full font-label-caps hover:bg-primary/10 transition-all">Saber Mais</button>
+</div>
+<div class="w-32 h-32 flex-shrink-0">
+<span class="material-symbols-outlined text-[120px] text-primary/20" style="font-variation-settings: 'FILL' 1;">celebration</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface-container/90 backdrop-blur-xl z-50 rounded-t-xl border-t border-outline-variant shadow-[0_-4px_12px_rgba(0,0,0,0.5)]">
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">auto_stories</span>
+<span class="font-label-caps text-label-caps mt-1">Álbum</span>
+</a>
+<a class="flex flex-col items-center justify-center text-primary font-bold bg-primary-container/20 rounded-xl px-3 py-1 active:scale-90 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="font-label-caps text-label-caps mt-1">Pacotes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-caps text-label-caps mt-1">Mercado</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-label-caps mt-1">Perfil</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions
+        document.querySelectorAll('.active\\:scale-95, .active\\:scale-90').forEach(el => {
+            el.addEventListener('touchstart', () => el.style.transform = 'scale(0.95)');
+            el.addEventListener('touchend', () => el.style.transform = 'scale(1)');
+        });
+
+        // Pack opening anticipation effect
+        const buyBtn = document.querySelector('button.bg-gradient-to-r');
+        buyBtn.addEventListener('click', () => {
+            buyBtn.innerHTML = '<span class="material-symbols-outlined animate-spin">refresh</span> Processando...';
+            setTimeout(() => {
+                buyBtn.innerHTML = '<span class="material-symbols-outlined">check_circle</span> Sucesso!';
+                buyBtn.classList.replace('from-primary-container', 'from-score-up');
+            }, 1500);
+        });
+    </script>
+</body></html>

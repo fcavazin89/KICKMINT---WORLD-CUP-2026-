@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Goleiro Defensor #04",
+    "description":  "Goleiro seguro. Defende chutes com reflexos afiados.",
+    "image":  "ipfs://QmZ2vQdF6ECXAquGUrjkUDkTyWXewo4V83btchCgoQJqCR",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "GOL"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  72
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1004"
+                       }
+                   ]
+}

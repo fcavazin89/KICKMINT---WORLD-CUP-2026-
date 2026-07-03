@@ -1,0 +1,7 @@
+node_modules/
+forge-artifacts/
+forge-cache/
+cache/
+artifacts/
+typechain-types/
+.env

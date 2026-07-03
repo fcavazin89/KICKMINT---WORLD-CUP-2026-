@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Lenda Meia #13",
+    "description":  "Gênio do meio-campo. Visão de jogo sobrenatural e passes milimétricos.",
+    "image":  "ipfs://QmRXAYA63TVwHqWVwSnqLkpBT9oAjHruSUKXwpTfmZ776q",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Épica"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "MEI"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  90
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "3001"
+                       }
+                   ]
+}

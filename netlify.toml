@@ -1,0 +1,14 @@
+[build]
+  # Base é a pasta do frontend dentro do monorepo
+  base    = "frontend"
+  command = "npm install --legacy-peer-deps && npm run build"
+  # O plugin @netlify/plugin-nextjs gerencia o publish automaticamente
+
+[build.environment]
+  NODE_VERSION = "20"
+  NODE_ENV     = "production"
+  # Variáveis públicas do frontend — altere para os valores reais
+  # NEXT_PUBLIC_BACKEND_URL = "https://sua-api.onrender.com"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"

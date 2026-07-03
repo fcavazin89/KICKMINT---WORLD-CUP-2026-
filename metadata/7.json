@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Ponta Ágil #07",
+    "description":  "Ponta rápido que parte pra cima da defesa. Especialista em um contra um.",
+    "image":  "ipfs://QmWq2BGmJBvEiQ2nzB3E4rJr3D9LeJBXhDaAfRMLuW5mBa",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  75
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1007"
+                       }
+                   ]
+}

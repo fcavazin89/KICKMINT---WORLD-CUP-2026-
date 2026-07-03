@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Atacante Relâmpago #01",
+    "description":  "Um atacante rápido da liga KickMint. Velocidade e drible são suas marcas.",
+    "image":  "ipfs://QmPDciVHZx1zfrZou4AAdniUQBBdJbrw4eL4nujmmVjrBX",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  75
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1001"
+                       }
+                   ]
+}

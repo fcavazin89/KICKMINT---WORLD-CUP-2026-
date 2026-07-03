@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Fenômeno Atacante #14",
+    "description":  "Atacante fenomenal. Velocidade, drible e finalização de outro nível.",
+    "image":  "ipfs://QmXXvDd8wc9FynpVUEDhfxXaGvkAi9Pi5ZX2atpA5coYQX",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Épica"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  91
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "3002"
+                       }
+                   ]
+}

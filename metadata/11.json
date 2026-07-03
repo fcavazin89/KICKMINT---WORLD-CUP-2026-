@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Defensor Sólido #11",
+    "description":  "Zagueiro de elite. Impenetrável no jogo aéreo e desarme preciso.",
+    "image":  "ipfs://QmfDXF8z6xJabauVLFwajMciYt5Az96vERT7yPKm221X5V",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Rara"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ZAG"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  83
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "2003"
+                       }
+                   ]
+}

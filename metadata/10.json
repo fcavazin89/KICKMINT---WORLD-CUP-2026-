@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Atacante Artilheiro #10",
+    "description":  "Artilheiro nato. Finalização precisa e posicionamento impecável.",
+    "image":  "ipfs://QmZmUcqWthT3oBY9a5Xje49mHHXGHfuPwFK7BasVPnFk4F",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Rara"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  84
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "2002"
+                       }
+                   ]
+}

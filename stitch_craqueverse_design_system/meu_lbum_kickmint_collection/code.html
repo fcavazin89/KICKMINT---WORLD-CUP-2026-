@@ -1,0 +1,294 @@
+<!DOCTYPE html><html class="dark" lang="pt-BR"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>KickMint - Álbum de Figurinhas</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800;900&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "primary-fixed": "#6ffbbe",
+                        "primary-container": "#10b981",
+                        "on-secondary": "#283044",
+                        "on-tertiary-container": "#711419",
+                        "on-secondary-container": "#adb4ce",
+                        "on-primary-container": "#00422b",
+                        "on-error": "#690005",
+                        "holo-gold": "#F59E0B",
+                        "on-background": "#dde4dd",
+                        "tertiary-fixed": "#ffdad7",
+                        "surface-container-low": "#161d19",
+                        "surface-container-high": "#242c27",
+                        "text-muted": "#94A3B8",
+                        "surface-tint": "#4edea3",
+                        "neon-purple": "#8B5CF6",
+                        "on-tertiary": "#650911",
+                        "text-primary": "#F8FAFC",
+                        "secondary-fixed": "#dae2fd",
+                        "error-container": "#93000a",
+                        "surface-dim": "#0e1511",
+                        "tertiary-fixed-dim": "#ffb3af",
+                        "score-up": "#22C55E",
+                        "secondary": "#bec6e0",
+                        "outline-variant": "#3c4a42",
+                        "on-primary": "#003824",
+                        "surface-variant": "#2f3632",
+                        "on-surface-variant": "#bbcabf",
+                        "outline": "#86948a",
+                        "on-tertiary-fixed": "#410005",
+                        "on-tertiary-fixed-variant": "#842225",
+                        "primary-fixed-dim": "#4edea3",
+                        "surface-container-highest": "#2f3632",
+                        "tertiary-container": "#fc7c78",
+                        "score-down": "#EF4444",
+                        "secondary-container": "#3f465c",
+                        "background": "#0e1511",
+                        "surface-bright": "#343b36",
+                        "primary": "#4edea3",
+                        "on-surface": "#dde4dd",
+                        "on-secondary-fixed": "#131b2e",
+                        "surface": "#0e1511",
+                        "on-secondary-fixed-variant": "#3f465c",
+                        "surface-container": "#1a211d",
+                        "on-primary-fixed-variant": "#005236",
+                        "inverse-primary": "#006c49",
+                        "inverse-surface": "#dde4dd",
+                        "surface-container-lowest": "#09100c",
+                        "inverse-on-surface": "#2b322d",
+                        "tertiary": "#ffb3af",
+                        "error": "#ffb4ab",
+                        "on-primary-fixed": "#002113",
+                        "secondary-fixed-dim": "#bec6e0"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "p-card": "16px",
+                        "gap-grid": "16px",
+                        "margin-desktop": "32px",
+                        "margin-mobile": "16px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "display-md": ["Montserrat"],
+                        "data-lg": ["JetBrains Mono"],
+                        "body-sm": ["Inter"],
+                        "data-md": ["JetBrains Mono"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "headline-sm": ["Montserrat"],
+                        "display-lg": ["Montserrat"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "display-md": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "data-lg": ["20px", {"lineHeight": "24px", "fontWeight": "500"}],
+                        "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+                        "data-md": ["16px", {"lineHeight": "20px", "fontWeight": "500"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "700"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "700"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(14, 21, 17, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(134, 148, 138, 0.1);
+        }
+        .gold-glow {
+            filter: drop-shadow(0 0 8px rgba(245, 158, 11, 0.4));
+        }
+        .blue-glow {
+            filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.4));
+        }
+        .nft-card-aspect {
+            aspect-ratio: 3/4;
+        }
+        @keyframes fade-in-up {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in-up {
+            animation: fade-in-up 0.4s ease-out forwards;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-24 selection:bg-primary selection:text-on-primary">
+<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant shadow-sm flex justify-between items-center px-margin-mobile h-16">
+<div class="flex items-center gap-2 cursor-pointer active:scale-95 transition-transform">
+<img alt="Logo KickMint" class="h-8 w-auto" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeOIZ13hzl1eAbn9G9hpMmjtS7hGknfbmOgbM1ctkVv7bQc7mv93qjPUIpy4maXc8ULshKHzsVDSGu3arX4sJFfIsrYv_Pfdi3Cormo2ofGV1cNDMmAGmR4kHy3z1Wk6EIPoqJqJmFBLL5AfFQtZVPTqqNC9QPhf4hwEn1J4-OybHdNM8aoR1stKUHuYVQrBGKsNlCuWfTBK6PcRuPm74uHC6YJrAaD4DvDo1j3-OvmKE1uM9-sCdcMtwkSInPbApsoso7Hg4Pnvk">
+<span class="font-display-md text-headline-sm font-black text-primary italic tracking-tighter">KickMint</span>
+</div>
+<div class="flex items-center gap-base bg-surface-container px-3 py-1.5 rounded-full border border-outline-variant cursor-pointer hover:text-primary-fixed transition-colors active:scale-95">
+<span class="material-symbols-outlined text-holo-gold" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+<span class="font-data-md text-primary">0.42 ETH</span>
+</div>
+</header>
+<main class="pt-20 px-margin-mobile max-w-5xl mx-auto">
+<!-- Progress Section -->
+<section class="mt-4 mb-8 glass-panel p-6 rounded-xl animate-fade-in-up">
+<div class="flex justify-between items-end mb-4">
+<div>
+<h2 class="font-headline-sm text-text-primary">Minha Coleção</h2>
+<p class="font-body-sm text-on-surface-variant">Temporada 2024 • Série A</p>
+</div>
+<div class="text-right">
+<span class="font-display-md text-primary">85</span>
+<span class="font-display-md text-on-surface-variant">/200</span>
+</div>
+</div>
+<div class="w-full bg-surface-variant h-3 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-primary to-teal-400 h-full w-[42.5%] shadow-[0_0_12px_rgba(78,222,163,0.4)] transition-all duration-1000"></div>
+</div>
+<div class="flex gap-4 mt-6">
+<div class="flex-1 bg-surface-container p-3 rounded-lg border border-outline-variant flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">star</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">Lendárias</p>
+<p class="font-data-md text-text-primary">03/10</p>
+</div>
+</div>
+<div class="flex-1 bg-surface-container p-3 rounded-lg border border-outline-variant flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-neon-purple/20 flex items-center justify-center text-neon-purple">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+<div>
+<p class="text-[10px] uppercase font-bold text-on-surface-variant tracking-wider">Raras</p>
+<p class="font-data-md text-text-primary">12/40</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Sticker Grid -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 pb-8">
+<!-- Legendary Owned Sticker -->
+<div class="relative nft-card-aspect rounded-xl overflow-hidden gold-glow border-2 border-holo-gold shadow-2xl transition-transform hover:scale-[1.02] cursor-pointer group animate-fade-in-up" style="animation-delay: 0.1s">
+<img alt="Bruno Verdant" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuElLS1nIqn6d_H-IyoSg-t9u12nIXxMFqbn0Exkt7ZVOgh3lnRwcPFo7awNyRZ4aC1QweJ536rTfPTwHleb45JlIQ4crZ3wFzZ3gCLV3avL_JlvV_QYfyrxML30X0hTkSPY1bTco8aQHxGEi17ZZ0ax88Gsn7LK1gPraaJt2chhJ5I1T3X3kjMDSevT9cBnORPYNTly2RvDa_6mdrEqrb1AWm55ttjzsovsBOo5gaiIdk20M31hswOLEc">
+<div class="absolute top-2 right-2 bg-holo-gold text-on-primary-fixed font-data-md px-2 py-0.5 rounded-md shadow-lg z-10 border border-on-primary-fixed/20 text-xs font-bold">
+                    x2
+                </div>
+<div class="absolute inset-x-0 bottom-0 p-3 bg-black/70 backdrop-blur-md border-t border-holo-gold/30">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-[10px] font-label-caps text-holo-gold uppercase">Lendária</p>
+<p class="font-headline-sm text-sm text-white truncate">Bruno Verdant</p>
+</div>
+<div class="text-right">
+<p class="font-data-md text-white">90</p>
+<p class="text-[8px] font-label-caps text-on-surface-variant uppercase">OVR</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Missing Sticker Slot -->
+<div class="nft-card-aspect rounded-xl border-2 border-dashed border-outline-variant bg-surface-container-low flex flex-col items-center justify-center group hover:border-primary transition-colors cursor-pointer animate-fade-in-up" style="animation-delay: 0.15s">
+<div class="w-20 h-20 bg-surface-variant/40 rounded-full flex items-center justify-center grayscale opacity-60 group-hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-outline">person</span>
+</div>
+<p class="mt-4 font-label-caps text-on-surface-variant text-[10px] uppercase tracking-widest group-hover:text-primary">Figurinha #086</p>
+</div>
+<!-- Rare Owned Sticker -->
+<div class="relative nft-card-aspect rounded-xl overflow-hidden blue-glow border-2 border-blue-500 shadow-xl transition-transform hover:scale-[1.02] cursor-pointer group animate-fade-in-up" style="animation-delay: 0.2s">
+<img alt="G. Silva" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDc10qRw6DkYr8_A3I6FLk8-yqgtQ-yDgbantHDpaQni_rlizZTRbMxgqFYO2nJrwrzaUD7gj9KtWBxLFURy3_Y3EK-NqAM8ylSIVkPUfPJbpXRQ4CPl7TKavFVpDsZK08tg2b96v2AA7ArXQQC_qfHWOpTHZDHIExMePWIESwH9g3ztzzsDCNSJPMNcxhO370Qx6gu9P-GnxopFBLBObAiUHMNdHGiqq02oMMDDAluBXm6wwCYe6SoUf9MJPFtyHywp1bEB81r71M">
+<div class="absolute inset-x-0 bottom-0 p-3 bg-black/70 backdrop-blur-md border-t border-blue-500/30">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-[10px] font-label-caps text-blue-400 uppercase">Rara</p>
+<p class="font-headline-sm text-sm text-white truncate">G. Silva</p>
+</div>
+<div class="text-right">
+<p class="font-data-md text-white">82</p>
+<p class="text-[8px] font-label-caps text-on-surface-variant uppercase">OVR</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Missing Sticker Slot -->
+<div class="nft-card-aspect rounded-xl border-2 border-dashed border-outline-variant bg-surface-container-low flex flex-col items-center justify-center group hover:border-primary transition-colors cursor-pointer animate-fade-in-up" style="animation-delay: 0.25s">
+<div class="w-20 h-20 bg-surface-variant/40 rounded-full flex items-center justify-center grayscale opacity-60 group-hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-outline">person</span>
+</div>
+<p class="mt-4 font-label-caps text-on-surface-variant text-[10px] uppercase tracking-widest group-hover:text-primary">Figurinha #088</p>
+</div>
+<!-- Missing Sticker Slot -->
+<div class="nft-card-aspect rounded-xl border-2 border-dashed border-outline-variant bg-surface-container-low flex flex-col items-center justify-center group hover:border-primary transition-colors cursor-pointer animate-fade-in-up" style="animation-delay: 0.3s">
+<div class="w-20 h-20 bg-surface-variant/40 rounded-full flex items-center justify-center grayscale opacity-60 group-hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined text-5xl text-outline">person</span>
+</div>
+<p class="mt-4 font-label-caps text-on-surface-variant text-[10px] uppercase tracking-widest group-hover:text-primary">Figurinha #089</p>
+</div>
+<!-- Common Owned Sticker -->
+<div class="relative nft-card-aspect rounded-xl overflow-hidden border-2 border-slate-500/50 bg-surface-container-highest transition-transform hover:scale-[1.02] cursor-pointer group animate-fade-in-up" style="animation-delay: 0.35s">
+<img alt="T. Mendes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB_gW7fJSkc26nHDTzVQ39UBh-JCZ71xkd3CJ_lwRSQbfvc53n0yNrpKXFE96b85Sz9UFW89_riqHZ1dzkeizI051k4FYWW0ye41EjN7Tc201O66gaYUpSevvJE74HnqwBmfIDyKgHyb1PPF93LzJ6jJF_18-fXAs5I8f5OcN44V21FUfgjUWOcqaiIQuD4wlNaP5moQwjLi6R_IJ3Tm-ZmcAJX-5NyVatcS5yo3U0-4Pv2FExZyxhwJIet6p79irGAKfzCh8MCEZU">
+<div class="absolute inset-x-0 bottom-0 p-3 bg-black/70 backdrop-blur-md border-t border-slate-500/30">
+<div class="flex justify-between items-center">
+<div>
+<p class="text-[10px] font-label-caps text-slate-300 uppercase">Comum</p>
+<p class="font-headline-sm text-sm text-white truncate">T. Mendes</p>
+</div>
+<div class="text-right">
+<p class="font-data-md text-white">76</p>
+<p class="text-[8px] font-label-caps text-on-surface-variant uppercase">OVR</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 py-2 pb-safe bg-surface-container/90 backdrop-blur-xl border-t border-outline-variant shadow-[0_-4px_12px_rgba(0,0,0,0.5)] z-50 rounded-t-xl">
+<button class="flex flex-col items-center justify-center text-primary font-bold bg-primary-container/20 rounded-xl px-4 py-2 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+<span class="font-label-caps text-[10px] mt-1">Álbum</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">inventory_2</span>
+<span class="font-label-caps text-[10px] mt-1">Pacotes</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-label-caps text-[10px] mt-1">Mercado</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-all active:scale-90 duration-200">
+<span class="material-symbols-outlined">person</span>
+<span class="font-label-caps text-[10px] mt-1">Perfil</span>
+</button>
+</nav>
+<div class="fixed bottom-24 right-6 z-40">
+<button class="w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-on-primary-container rounded-full shadow-lg shadow-primary/20 flex items-center justify-center active:scale-95 transition-transform group">
+<span class="material-symbols-outlined text-3xl group-hover:rotate-12 transition-transform">add_box</span>
+</button>
+</div>
+<script>
+        document.querySelectorAll('.nft-card-aspect, .group').forEach(card => {
+            card.addEventListener('mousedown', () => {
+                card.classList.add('scale-95');
+            });
+            card.addEventListener('mouseup', () => {
+                card.classList.remove('scale-95');
+            });
+            card.addEventListener('mouseleave', () => {
+                card.classList.remove('scale-95');
+            });
+        });
+    </script>
+</body></html>

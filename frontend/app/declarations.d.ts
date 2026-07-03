@@ -1,0 +1,10 @@
+declare module "wagmi";
+declare module "wagmi/chains";
+declare module "@rainbow-me/rainbowkit";
+declare module "framer-motion";
+declare module "@tanstack/react-query";
+declare module "viem";
+declare module "@web3auth/modal";
+declare module "@web3auth/base";
+declare module "@web3auth/ethereum-provider";
+declare module "@biconomy/account";

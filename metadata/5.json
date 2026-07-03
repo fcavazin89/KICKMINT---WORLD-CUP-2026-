@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Lateral Veloz #05",
+    "description":  "Lateral que sobe ao ataque com frequência. Cruzamentos precisos.",
+    "image":  "ipfs://QmZhuFV8WcptL5CEKr9sepCc2keKVFc8mofMcmPiLcDp5Y",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "LAT"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  73
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1005"
+                       }
+                   ]
+}

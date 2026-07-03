@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Goleiro Muralha #12",
+    "description":  "Goleiro de reflexos sobre-humanos. Defende o indefensável.",
+    "image":  "ipfs://Qmc63pPDMCQrCtGxkuzTwvrwPcXHC3mnAUPzkrPR281ftq",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Rara"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "GOL"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  85
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "2004"
+                       }
+                   ]
+}

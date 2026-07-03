@@ -1,0 +1,23 @@
+﻿{
+    "name":  "GOAT - O Escolhido #16",
+    "description":  "O jogador mais raro de todos. Lenda absoluta do futebol. Sorteado apenas para os sortudos.",
+    "image":  "ipfs://QmenXqkrLQU7BpuapUD9mKjjbtTvSZGbJewhzsXzx6HCay",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Lendária"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  99
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "4001"
+                       }
+                   ]
+}

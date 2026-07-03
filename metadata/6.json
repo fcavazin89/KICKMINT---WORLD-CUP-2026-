@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Volante Marcador #06",
+    "description":  "Volante de marcação forte. Protege a defesa e quebra jogadas.",
+    "image":  "ipfs://Qmc95g1JSYx3pQxtp8RNXNmm8zYo9CrGFTJfoqrG6WNxaZ",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "VOL"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  74
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1006"
+                       }
+                   ]
+}

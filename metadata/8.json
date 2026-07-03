@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Centroavante Tanque #08",
+    "description":  "Centroavante forte e oportunista. Finalização potente.",
+    "image":  "ipfs://QmQax7e1yuZYb8mCWpS1KLuh5SAdWMGNHwHhSK596nT5w9",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Comum"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "ATA"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  76
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "1008"
+                       }
+                   ]
+}

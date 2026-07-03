@@ -1,0 +1,23 @@
+﻿{
+    "name":  "Craque Meia #09",
+    "description":  "Meia ofensivo de elite. Chute de longa distância e passes geniais.",
+    "image":  "ipfs://QmVEjrUKGyXAmzBDzSrG2XcvCvnhUkWnhFpKMwz5AJhpXb",
+    "attributes":  [
+                       {
+                           "trait_type":  "Raridade",
+                           "value":  "Rara"
+                       },
+                       {
+                           "trait_type":  "Posição",
+                           "value":  "MEI"
+                       },
+                       {
+                           "trait_type":  "Overall",
+                           "value":  82
+                       },
+                       {
+                           "trait_type":  "API_Player_ID",
+                           "value":  "2001"
+                       }
+                   ]
+}

@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#F59E0B;stop-opacity:0.05" />
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="30" fill="url(#bg)" stroke="#F59E0B" stroke-width="4"/>
+  <circle cx="200" cy="160" r="70" fill="#F59E0B" opacity="0.2" stroke="#F59E0B" stroke-width="3"/>
+  <text x="200" y="150" text-anchor="middle" font-size="60" fill="#F59E0B" font-family="sans-serif">16</text>
+  <text x="200" y="195" text-anchor="middle" font-size="14" fill="#F59E0B" font-family="sans-serif" font-weight="bold">ATA</text>
+  <text x="200" y="260" text-anchor="middle" font-size="18" fill="white" font-family="sans-serif" font-weight="bold">GOAT</text>
+  <text x="200" y="290" text-anchor="middle" font-size="12" fill="#a0a0a0" font-family="sans-serif">LENDÁRIA</text>
+  <text x="200" y="330" text-anchor="middle" font-size="14" fill="#F59E0B" font-family="sans-serif">★★★★★</text>
+</svg>
